@@ -1,0 +1,312 @@
+{
+ "giorno": "2026-11-29",
+ "generato_utc": "2026-11-30T07:21:27+00:00",
+ "completo": true,
+ "metodo": "media delle analisi ECMWF (IFS, passo 0) delle ore 00/06/12/18 UTC, confrontata con il normale 1991-2020 da ERA5 calcolato allo stesso modo",
+ "fonte_presente": "ECMWF Open Data, analisi IFS, licenza CC BY 4.0",
+ "fonte_normale": "ERA5, Copernicus Climate Change Service (C3S), licenza CC BY 4.0",
+ "licenza": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+ "attribuzione_obbligatoria": "Dati: ClimaAperto di Emanuel Ciuro (https://emanuelc89.github.io/climaaperto/), elaborazione di analisi ECMWF Open Data e di dati ERA5 Copernicus C3S (CC BY 4.0)",
+ "citta": [
+  {
+   "slug": "roma",
+   "nome": "Roma",
+   "punto_griglia": {
+    "lat": 42.0,
+    "lon": 12.5
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 6.56,
+    "06": 6.61,
+    "12": 13.15,
+    "18": 7.59
+   },
+   "normale": 9.91,
+   "media_giornaliera": 8.48,
+   "anomalia": -1.43,
+   "classe": "nella_norma",
+   "frase": "Il 29 novembre nell'area di Roma la temperatura media è stata di 8 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "milano",
+   "nome": "Milano",
+   "punto_griglia": {
+    "lat": 45.25,
+    "lon": 9.25
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 2.06,
+    "06": -0.14,
+    "12": 6.65,
+    "18": 4.09
+   },
+   "normale": 6.29,
+   "media_giornaliera": 3.16,
+   "anomalia": -3.13,
+   "classe": "freddo",
+   "frase": "Il 29 novembre nell'area di Milano la temperatura media è stata di 3 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+  },
+  {
+   "slug": "napoli",
+   "nome": "Napoli",
+   "punto_griglia": {
+    "lat": 41.0,
+    "lon": 14.5
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 6.81,
+    "06": 6.61,
+    "12": 11.65,
+    "18": 8.09
+   },
+   "normale": 9.9,
+   "media_giornaliera": 8.29,
+   "anomalia": -1.61,
+   "classe": "nella_norma",
+   "frase": "Il 29 novembre nell'area di Napoli la temperatura media è stata di 8 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "torino",
+   "nome": "Torino",
+   "punto_griglia": {
+    "lat": 45.0,
+    "lon": 7.75
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 2.56,
+    "06": 1.36,
+    "12": 7.65,
+    "18": 3.59
+   },
+   "normale": 5.14,
+   "media_giornaliera": 3.79,
+   "anomalia": -1.35,
+   "classe": "nella_norma",
+   "frase": "Il 29 novembre nell'area di Torino la temperatura media è stata di 4 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "bologna",
+   "nome": "Bologna",
+   "punto_griglia": {
+    "lat": 44.5,
+    "lon": 11.5
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 3.31,
+    "06": 1.36,
+    "12": 8.15,
+    "18": 4.34
+   },
+   "normale": 7.26,
+   "media_giornaliera": 4.29,
+   "anomalia": -2.97,
+   "classe": "freddo",
+   "frase": "Il 29 novembre nell'area di Bologna la temperatura media è stata di 4 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+  },
+  {
+   "slug": "firenze",
+   "nome": "Firenze",
+   "punto_griglia": {
+    "lat": 43.75,
+    "lon": 11.25
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 6.06,
+    "06": 4.86,
+    "12": 8.9,
+    "18": 6.09
+   },
+   "normale": 7.39,
+   "media_giornaliera": 6.48,
+   "anomalia": -0.91,
+   "classe": "nella_norma",
+   "frase": "Il 29 novembre nell'area di Firenze la temperatura media è stata di 6 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "bari",
+   "nome": "Bari",
+   "punto_griglia": {
+    "lat": 41.0,
+    "lon": 16.75
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 9.06,
+    "06": 8.86,
+    "12": 11.65,
+    "18": 10.09
+   },
+   "normale": 11.08,
+   "media_giornaliera": 9.91,
+   "anomalia": -1.17,
+   "classe": "nella_norma",
+   "frase": "Il 29 novembre nell'area di Bari la temperatura media è stata di 10 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "catania",
+   "nome": "Catania",
+   "punto_griglia": {
+    "lat": 37.5,
+    "lon": 15.0
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 10.31,
+    "06": 9.36,
+    "12": 16.9,
+    "18": 12.09
+   },
+   "normale": 12.83,
+   "media_giornaliera": 12.16,
+   "anomalia": -0.67,
+   "classe": "nella_norma",
+   "frase": "Il 29 novembre nell'area di Catania la temperatura media è stata di 12 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "verona",
+   "nome": "Verona",
+   "punto_griglia": {
+    "lat": 45.25,
+    "lon": 11.0
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 2.56,
+    "06": 0.36,
+    "12": 8.4,
+    "18": 5.09
+   },
+   "normale": 6.82,
+   "media_giornaliera": 4.1,
+   "anomalia": -2.72,
+   "classe": "freddo",
+   "frase": "Il 29 novembre nell'area di Verona la temperatura media è stata di 4 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+  },
+  {
+   "slug": "venezia",
+   "nome": "Venezia",
+   "punto_griglia": {
+    "lat": 45.5,
+    "lon": 12.25
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 3.56,
+    "06": 1.36,
+    "12": 9.4,
+    "18": 6.09
+   },
+   "normale": 8.49,
+   "media_giornaliera": 5.1,
+   "anomalia": -3.39,
+   "classe": "freddo",
+   "frase": "Il 29 novembre nell'area di Venezia la temperatura media è stata di 5 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+  },
+  {
+   "slug": "padova",
+   "nome": "Padova",
+   "punto_griglia": {
+    "lat": 45.5,
+    "lon": 11.75
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 1.81,
+    "06": 1.36,
+    "12": 8.9,
+    "18": 4.34
+   },
+   "normale": 6.44,
+   "media_giornaliera": 4.1,
+   "anomalia": -2.34,
+   "classe": "freddo",
+   "frase": "Il 29 novembre nell'area di Padova la temperatura media è stata di 4 °C, circa 2 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+  },
+  {
+   "slug": "cagliari",
+   "nome": "Cagliari",
+   "punto_griglia": {
+    "lat": 39.25,
+    "lon": 9.0
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 8.56,
+    "06": 6.86,
+    "12": 15.15,
+    "18": 11.84
+   },
+   "normale": 12.65,
+   "media_giornaliera": 10.6,
+   "anomalia": -2.05,
+   "classe": "freddo",
+   "frase": "Il 29 novembre nell'area di Cagliari la temperatura media è stata di 11 °C, circa 2 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+  }
+ ]
+}
