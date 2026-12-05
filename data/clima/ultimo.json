@@ -1,6 +1,6 @@
 {
- "giorno": "2026-12-03",
- "generato_utc": "2026-12-04T13:21:08+00:00",
+ "giorno": "2026-12-04",
+ "generato_utc": "2026-12-05T07:21:10+00:00",
  "completo": true,
  "metodo": "media delle analisi ECMWF (IFS, passo 0) delle ore 00/06/12/18 UTC, confrontata con il normale 1991-2020 da ERA5 calcolato allo stesso modo",
  "fonte_presente": "ECMWF Open Data, analisi IFS, licenza CC BY 4.0",
@@ -22,16 +22,16 @@
     18
    ],
    "valori_orari": {
-    "00": 2.48,
-    "06": 0.26,
-    "12": 10.46,
-    "18": 7.24
+    "00": 2.53,
+    "06": 0.47,
+    "12": 10.32,
+    "18": 5.81
    },
-   "normale": 9.28,
-   "media_giornaliera": 5.11,
-   "anomalia": -4.17,
+   "normale": 9.13,
+   "media_giornaliera": 4.78,
+   "anomalia": -4.35,
    "classe": "freddo",
-   "frase": "Il 3 dicembre nell'area di Roma la temperatura media è stata di 5 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "frase": "Il 4 dicembre nell'area di Roma la temperatura media è stata di 5 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "milano",
@@ -47,16 +47,16 @@
     18
    ],
    "valori_orari": {
-    "00": -1.52,
-    "06": -1.99,
-    "12": 2.96,
-    "18": 1.99
+    "00": 0.28,
+    "06": -1.53,
+    "12": 3.57,
+    "18": 0.81
    },
-   "normale": 5.6,
-   "media_giornaliera": 0.36,
-   "anomalia": -5.24,
+   "normale": 5.47,
+   "media_giornaliera": 0.78,
+   "anomalia": -4.69,
    "classe": "molto_freddo",
-   "frase": "Il 3 dicembre nell'area di Milano la temperatura media è stata di 0 °C, circa 5 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "frase": "Il 4 dicembre nell'area di Milano la temperatura media è stata di 1 °C, circa 5 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "napoli",
@@ -72,16 +72,16 @@
     18
    ],
    "valori_orari": {
-    "00": 3.23,
-    "06": 2.51,
-    "12": 11.46,
-    "18": 5.49
+    "00": 3.03,
+    "06": 1.47,
+    "12": 13.57,
+    "18": 6.31
    },
-   "normale": 9.33,
-   "media_giornaliera": 5.67,
-   "anomalia": -3.66,
+   "normale": 9.18,
+   "media_giornaliera": 6.1,
+   "anomalia": -3.08,
    "classe": "freddo",
-   "frase": "Il 3 dicembre nell'area di Napoli la temperatura media è stata di 6 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "frase": "Il 4 dicembre nell'area di Napoli la temperatura media è stata di 6 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
   },
   {
    "slug": "torino",
@@ -97,16 +97,16 @@
     18
    ],
    "valori_orari": {
-    "00": -0.52,
-    "06": -1.74,
-    "12": 5.21,
-    "18": 2.24
+    "00": -0.72,
+    "06": -1.78,
+    "12": 6.82,
+    "18": 2.81
    },
-   "normale": 4.54,
-   "media_giornaliera": 1.3,
-   "anomalia": -3.24,
+   "normale": 4.42,
+   "media_giornaliera": 1.78,
+   "anomalia": -2.64,
    "classe": "freddo",
-   "frase": "Il 3 dicembre nell'area di Torino la temperatura media è stata di 1 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "frase": "Il 4 dicembre nell'area di Torino la temperatura media è stata di 2 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
   },
   {
    "slug": "bologna",
@@ -122,16 +122,16 @@
     18
    ],
    "valori_orari": {
-    "00": -1.52,
-    "06": -2.24,
-    "12": 5.71,
-    "18": 0.24
+    "00": -0.97,
+    "06": -2.28,
+    "12": 4.82,
+    "18": 1.31
    },
-   "normale": 6.53,
-   "media_giornaliera": 0.55,
-   "anomalia": -5.98,
+   "normale": 6.37,
+   "media_giornaliera": 0.72,
+   "anomalia": -5.65,
    "classe": "molto_freddo",
-   "frase": "Il 3 dicembre nell'area di Bologna la temperatura media è stata di 1 °C, circa 6 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "frase": "Il 4 dicembre nell'area di Bologna la temperatura media è stata di 1 °C, circa 6 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "firenze",
@@ -147,16 +147,16 @@
     18
    ],
    "valori_orari": {
-    "00": -3.77,
-    "06": -3.49,
-    "12": 7.96,
-    "18": 2.74
+    "00": -2.47,
+    "06": -3.28,
+    "12": 8.07,
+    "18": 1.56
    },
-   "normale": 6.76,
-   "media_giornaliera": 0.86,
-   "anomalia": -5.9,
+   "normale": 6.62,
+   "media_giornaliera": 0.97,
+   "anomalia": -5.65,
    "classe": "molto_freddo",
-   "frase": "Il 3 dicembre nell'area di Firenze la temperatura media è stata di 1 °C, circa 6 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "frase": "Il 4 dicembre nell'area di Firenze la temperatura media è stata di 1 °C, circa 6 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "bari",
@@ -172,16 +172,16 @@
     18
    ],
    "valori_orari": {
-    "00": 4.48,
-    "06": 5.26,
-    "12": 11.96,
-    "18": 6.74
+    "00": 4.53,
+    "06": 3.97,
+    "12": 12.32,
+    "18": 6.56
    },
-   "normale": 10.54,
-   "media_giornaliera": 7.11,
-   "anomalia": -3.43,
+   "normale": 10.41,
+   "media_giornaliera": 6.85,
+   "anomalia": -3.56,
    "classe": "freddo",
-   "frase": "Il 3 dicembre nell'area di Bari la temperatura media è stata di 7 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "frase": "Il 4 dicembre nell'area di Bari la temperatura media è stata di 7 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "catania",
@@ -197,16 +197,16 @@
     18
    ],
    "valori_orari": {
-    "00": 9.23,
-    "06": 6.51,
-    "12": 14.21,
-    "18": 10.49
+    "00": 7.28,
+    "06": 6.97,
+    "12": 16.07,
+    "18": 11.06
    },
-   "normale": 12.34,
-   "media_giornaliera": 10.11,
-   "anomalia": -2.23,
-   "classe": "freddo",
-   "frase": "Il 3 dicembre nell'area di Catania la temperatura media è stata di 10 °C, circa 2 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "normale": 12.22,
+   "media_giornaliera": 10.35,
+   "anomalia": -1.87,
+   "classe": "nella_norma",
+   "frase": "Il 4 dicembre nell'area di Catania la temperatura media è stata di 10 °C, nella norma per questo periodo dell'anno."
   },
   {
    "slug": "verona",
@@ -222,16 +222,16 @@
     18
    ],
    "valori_orari": {
-    "00": -0.52,
-    "06": 0.26,
-    "12": 3.71,
-    "18": 1.24
+    "00": 0.03,
+    "06": -1.28,
+    "12": 5.07,
+    "18": 0.06
    },
-   "normale": 6.12,
-   "media_giornaliera": 1.17,
-   "anomalia": -4.95,
+   "normale": 5.98,
+   "media_giornaliera": 0.97,
+   "anomalia": -5.01,
    "classe": "molto_freddo",
-   "frase": "Il 3 dicembre nell'area di Verona la temperatura media è stata di 1 °C, circa 5 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "frase": "Il 4 dicembre nell'area di Verona la temperatura media è stata di 1 °C, circa 5 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "venezia",
@@ -247,16 +247,16 @@
     18
    ],
    "valori_orari": {
-    "00": -2.77,
-    "06": -2.49,
-    "12": 3.96,
-    "18": 0.24
+    "00": -2.47,
+    "06": -2.53,
+    "12": 8.07,
+    "18": 3.56
    },
-   "normale": 7.85,
-   "media_giornaliera": -0.26,
-   "anomalia": -8.11,
-   "classe": "eccezionale",
-   "frase": "Il 3 dicembre nell'area di Venezia la temperatura media è stata di 0 °C, circa 8 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È un valore sotto ogni giornata di questo periodo nei 30 anni di riferimento."
+   "normale": 7.72,
+   "media_giornaliera": 1.66,
+   "anomalia": -6.06,
+   "classe": "molto_freddo",
+   "frase": "Il 4 dicembre nell'area di Venezia la temperatura media è stata di 2 °C, circa 6 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "padova",
@@ -272,16 +272,16 @@
     18
    ],
    "valori_orari": {
-    "00": -2.02,
-    "06": -2.24,
-    "12": 3.46,
-    "18": 0.24
+    "00": -1.97,
+    "06": -1.78,
+    "12": 6.82,
+    "18": 1.56
    },
-   "normale": 5.75,
-   "media_giornaliera": -0.14,
-   "anomalia": -5.89,
-   "classe": "molto_freddo",
-   "frase": "Il 3 dicembre nell'area di Padova la temperatura media è stata di 0 °C, circa 6 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "normale": 5.6,
+   "media_giornaliera": 1.16,
+   "anomalia": -4.44,
+   "classe": "freddo",
+   "frase": "Il 4 dicembre nell'area di Padova la temperatura media è stata di 1 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "cagliari",
@@ -297,16 +297,16 @@
     18
    ],
    "valori_orari": {
-    "00": 9.23,
-    "06": 7.01,
-    "12": 15.46,
-    "18": 10.99
+    "00": 7.28,
+    "06": 5.97,
+    "12": 14.32,
+    "18": 10.31
    },
-   "normale": 12.2,
-   "media_giornaliera": 10.67,
-   "anomalia": -1.53,
-   "classe": "nella_norma",
-   "frase": "Il 3 dicembre nell'area di Cagliari la temperatura media è stata di 11 °C, nella norma per questo periodo dell'anno."
+   "normale": 12.1,
+   "media_giornaliera": 9.47,
+   "anomalia": -2.63,
+   "classe": "freddo",
+   "frase": "Il 4 dicembre nell'area di Cagliari la temperatura media è stata di 9 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
   }
  ]
 }
