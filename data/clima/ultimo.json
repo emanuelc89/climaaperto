@@ -1,6 +1,6 @@
 {
- "giorno": "2026-12-07",
- "generato_utc": "2026-12-08T13:21:16+00:00",
+ "giorno": "2026-12-08",
+ "generato_utc": "2026-12-09T07:21:24+00:00",
  "completo": true,
  "metodo": "media delle analisi ECMWF (IFS, passo 0) delle ore 00/06/12/18 UTC, confrontata con il normale 1991-2020 da ERA5 calcolato allo stesso modo",
  "fonte_presente": "ECMWF Open Data, analisi IFS, licenza CC BY 4.0",
@@ -22,16 +22,16 @@
     18
    ],
    "valori_orari": {
-    "00": 2.83,
-    "06": 0.14,
-    "12": 9.86,
-    "18": 5.52
+    "00": 1.33,
+    "06": -1.19,
+    "12": 9.52,
+    "18": 5.35
    },
-   "normale": 8.88,
-   "media_giornaliera": 4.59,
-   "anomalia": -4.29,
-   "classe": "freddo",
-   "frase": "Il 7 dicembre nell'area di Roma la temperatura media è stata di 5 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "normale": 8.82,
+   "media_giornaliera": 3.75,
+   "anomalia": -5.07,
+   "classe": "molto_freddo",
+   "frase": "Il 8 dicembre nell'area di Roma la temperatura media è stata di 4 °C, circa 5 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "milano",
@@ -47,16 +47,16 @@
     18
    ],
    "valori_orari": {
-    "00": -1.92,
-    "06": -2.36,
-    "12": 2.61,
-    "18": -0.73
+    "00": -2.17,
+    "06": -1.44,
+    "12": 3.77,
+    "18": 2.1
    },
-   "normale": 5.14,
-   "media_giornaliera": -0.6,
-   "anomalia": -5.74,
-   "classe": "molto_freddo",
-   "frase": "Il 7 dicembre nell'area di Milano la temperatura media è stata di -1 °C, circa 6 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "normale": 5.05,
+   "media_giornaliera": 0.57,
+   "anomalia": -4.48,
+   "classe": "freddo",
+   "frase": "Il 8 dicembre nell'area di Milano la temperatura media è stata di 1 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "napoli",
@@ -72,16 +72,16 @@
     18
    ],
    "valori_orari": {
-    "00": 4.33,
-    "06": 4.14,
-    "12": 10.11,
-    "18": 6.02
+    "00": 3.83,
+    "06": 1.31,
+    "12": 10.77,
+    "18": 5.6
    },
-   "normale": 8.93,
-   "media_giornaliera": 6.15,
-   "anomalia": -2.78,
+   "normale": 8.86,
+   "media_giornaliera": 5.38,
+   "anomalia": -3.48,
    "classe": "freddo",
-   "frase": "Il 7 dicembre nell'area di Napoli la temperatura media è stata di 6 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "frase": "Il 8 dicembre nell'area di Napoli la temperatura media è stata di 5 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
   },
   {
    "slug": "torino",
@@ -97,16 +97,16 @@
     18
    ],
    "valori_orari": {
-    "00": -0.42,
-    "06": -1.36,
-    "12": 6.86,
-    "18": 1.77
+    "00": -0.67,
+    "06": -2.44,
+    "12": 6.02,
+    "18": 2.1
    },
-   "normale": 4.15,
-   "media_giornaliera": 1.71,
-   "anomalia": -2.44,
+   "normale": 4.08,
+   "media_giornaliera": 1.25,
+   "anomalia": -2.83,
    "classe": "freddo",
-   "frase": "Il 7 dicembre nell'area di Torino la temperatura media è stata di 2 °C, circa 2 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "frase": "Il 8 dicembre nell'area di Torino la temperatura media è stata di 1 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
   },
   {
    "slug": "bologna",
@@ -123,15 +123,15 @@
    ],
    "valori_orari": {
     "00": 0.08,
-    "06": -1.11,
-    "12": 6.36,
-    "18": 1.52
+    "06": -0.69,
+    "12": 6.52,
+    "18": 3.35
    },
-   "normale": 6.04,
-   "media_giornaliera": 1.71,
-   "anomalia": -4.33,
+   "normale": 5.95,
+   "media_giornaliera": 2.32,
+   "anomalia": -3.63,
    "classe": "freddo",
-   "frase": "Il 7 dicembre nell'area di Bologna la temperatura media è stata di 2 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "frase": "Il 8 dicembre nell'area di Bologna la temperatura media è stata di 2 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
   },
   {
    "slug": "firenze",
@@ -147,16 +147,16 @@
     18
    ],
    "valori_orari": {
-    "00": 1.58,
-    "06": -0.86,
-    "12": 9.86,
-    "18": 3.27
+    "00": -2.42,
+    "06": -2.69,
+    "12": 8.52,
+    "18": 4.1
    },
-   "normale": 6.42,
-   "media_giornaliera": 3.46,
-   "anomalia": -2.96,
-   "classe": "freddo",
-   "frase": "Il 7 dicembre nell'area di Firenze la temperatura media è stata di 3 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "normale": 6.38,
+   "media_giornaliera": 1.88,
+   "anomalia": -4.5,
+   "classe": "molto_freddo",
+   "frase": "Il 8 dicembre nell'area di Firenze la temperatura media è stata di 2 °C, circa 5 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "bari",
@@ -172,16 +172,16 @@
     18
    ],
    "valori_orari": {
-    "00": 4.58,
-    "06": 4.14,
-    "12": 8.61,
-    "18": 3.77
+    "00": 3.08,
+    "06": 2.56,
+    "12": 11.02,
+    "18": 5.6
    },
-   "normale": 10.12,
-   "media_giornaliera": 5.28,
-   "anomalia": -4.84,
-   "classe": "molto_freddo",
-   "frase": "Il 7 dicembre nell'area di Bari la temperatura media è stata di 5 °C, circa 5 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "normale": 10.05,
+   "media_giornaliera": 5.57,
+   "anomalia": -4.48,
+   "classe": "freddo",
+   "frase": "Il 8 dicembre nell'area di Bari la temperatura media è stata di 6 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "catania",
@@ -197,16 +197,16 @@
     18
    ],
    "valori_orari": {
-    "00": 8.83,
-    "06": 7.14,
-    "12": 13.86,
-    "18": 10.77
+    "00": 9.33,
+    "06": 9.56,
+    "12": 12.02,
+    "18": 8.85
    },
-   "normale": 11.93,
-   "media_giornaliera": 10.15,
-   "anomalia": -1.78,
+   "normale": 11.84,
+   "media_giornaliera": 9.94,
+   "anomalia": -1.9,
    "classe": "nella_norma",
-   "frase": "Il 7 dicembre nell'area di Catania la temperatura media è stata di 10 °C, nella norma per questo periodo dell'anno."
+   "frase": "Il 8 dicembre nell'area di Catania la temperatura media è stata di 10 °C, nella norma per questo periodo dell'anno."
   },
   {
    "slug": "verona",
@@ -222,16 +222,16 @@
     18
    ],
    "valori_orari": {
-    "00": 0.58,
-    "06": -2.36,
-    "12": 5.11,
-    "18": 1.27
+    "00": 0.33,
+    "06": 0.06,
+    "12": 5.52,
+    "18": 2.1
    },
-   "normale": 5.67,
-   "media_giornaliera": 1.15,
-   "anomalia": -4.52,
-   "classe": "molto_freddo",
-   "frase": "Il 7 dicembre nell'area di Verona la temperatura media è stata di 1 °C, circa 5 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "normale": 5.57,
+   "media_giornaliera": 2.0,
+   "anomalia": -3.57,
+   "classe": "freddo",
+   "frase": "Il 8 dicembre nell'area di Verona la temperatura media è stata di 2 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "venezia",
@@ -247,16 +247,16 @@
     18
    ],
    "valori_orari": {
-    "00": 0.33,
-    "06": -0.61,
-    "12": 7.11,
-    "18": 2.52
+    "00": -0.42,
+    "06": -1.44,
+    "12": 4.02,
+    "18": 1.1
    },
-   "normale": 7.42,
-   "media_giornaliera": 2.34,
-   "anomalia": -5.08,
+   "normale": 7.34,
+   "media_giornaliera": 0.82,
+   "anomalia": -6.52,
    "classe": "molto_freddo",
-   "frase": "Il 7 dicembre nell'area di Venezia la temperatura media è stata di 2 °C, circa 5 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "frase": "Il 8 dicembre nell'area di Venezia la temperatura media è stata di 1 °C, circa 7 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "padova",
@@ -273,15 +273,15 @@
    ],
    "valori_orari": {
     "00": -0.92,
-    "06": -3.86,
-    "12": 6.86,
-    "18": 2.02
+    "06": -1.44,
+    "12": 4.52,
+    "18": 1.1
    },
-   "normale": 5.29,
-   "media_giornaliera": 1.03,
-   "anomalia": -4.26,
+   "normale": 5.19,
+   "media_giornaliera": 0.82,
+   "anomalia": -4.37,
    "classe": "freddo",
-   "frase": "Il 7 dicembre nell'area di Padova la temperatura media è stata di 1 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "frase": "Il 8 dicembre nell'area di Padova la temperatura media è stata di 1 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "cagliari",
@@ -297,16 +297,16 @@
     18
    ],
    "valori_orari": {
-    "00": 8.33,
-    "06": 6.14,
-    "12": 15.11,
-    "18": 12.52
+    "00": 7.58,
+    "06": 5.31,
+    "12": 13.77,
+    "18": 9.6
    },
-   "normale": 11.87,
-   "media_giornaliera": 10.53,
-   "anomalia": -1.34,
-   "classe": "nella_norma",
-   "frase": "Il 7 dicembre nell'area di Cagliari la temperatura media è stata di 11 °C, nella norma per questo periodo dell'anno."
+   "normale": 11.82,
+   "media_giornaliera": 9.07,
+   "anomalia": -2.75,
+   "classe": "freddo",
+   "frase": "Il 8 dicembre nell'area di Cagliari la temperatura media è stata di 9 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
   }
  ]
 }
