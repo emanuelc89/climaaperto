@@ -1,0 +1,312 @@
+{
+ "giorno": "2026-12-10",
+ "generato_utc": "2026-12-11T07:21:21+00:00",
+ "completo": true,
+ "metodo": "media delle analisi ECMWF (IFS, passo 0) delle ore 00/06/12/18 UTC, confrontata con il normale 1991-2020 da ERA5 calcolato allo stesso modo",
+ "fonte_presente": "ECMWF Open Data, analisi IFS, licenza CC BY 4.0",
+ "fonte_normale": "ERA5, Copernicus Climate Change Service (C3S), licenza CC BY 4.0",
+ "licenza": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+ "attribuzione_obbligatoria": "Dati: ClimaAperto di Emanuel Ciuro (https://emanuelc89.github.io/climaaperto/), elaborazione di analisi ECMWF Open Data e di dati ERA5 Copernicus C3S (CC BY 4.0)",
+ "citta": [
+  {
+   "slug": "roma",
+   "nome": "Roma",
+   "punto_griglia": {
+    "lat": 42.0,
+    "lon": 12.5
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 6.24,
+    "06": 3.65,
+    "12": 13.18,
+    "18": 8.14
+   },
+   "normale": 8.7,
+   "media_giornaliera": 7.8,
+   "anomalia": -0.9,
+   "classe": "nella_norma",
+   "frase": "Il 10 dicembre nell'area di Roma la temperatura media è stata di 8 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "milano",
+   "nome": "Milano",
+   "punto_griglia": {
+    "lat": 45.25,
+    "lon": 9.25
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 3.74,
+    "06": 1.15,
+    "12": 7.93,
+    "18": 4.14
+   },
+   "normale": 4.85,
+   "media_giornaliera": 4.24,
+   "anomalia": -0.61,
+   "classe": "nella_norma",
+   "frase": "Il 10 dicembre nell'area di Milano la temperatura media è stata di 4 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "napoli",
+   "nome": "Napoli",
+   "punto_griglia": {
+    "lat": 41.0,
+    "lon": 14.5
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 5.74,
+    "06": 4.9,
+    "12": 13.43,
+    "18": 7.89
+   },
+   "normale": 8.74,
+   "media_giornaliera": 7.99,
+   "anomalia": -0.75,
+   "classe": "nella_norma",
+   "frase": "Il 10 dicembre nell'area di Napoli la temperatura media è stata di 8 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "torino",
+   "nome": "Torino",
+   "punto_griglia": {
+    "lat": 45.0,
+    "lon": 7.75
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 0.99,
+    "06": 0.4,
+    "12": 10.18,
+    "18": 4.89
+   },
+   "normale": 3.93,
+   "media_giornaliera": 4.12,
+   "anomalia": 0.19,
+   "classe": "nella_norma",
+   "frase": "Il 10 dicembre nell'area di Torino la temperatura media è stata di 4 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "bologna",
+   "nome": "Bologna",
+   "punto_griglia": {
+    "lat": 44.5,
+    "lon": 11.5
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 1.24,
+    "06": 0.65,
+    "12": 4.68,
+    "18": 3.64
+   },
+   "normale": 5.76,
+   "media_giornaliera": 2.55,
+   "anomalia": -3.21,
+   "classe": "freddo",
+   "frase": "Il 10 dicembre nell'area di Bologna la temperatura media è stata di 3 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+  },
+  {
+   "slug": "firenze",
+   "nome": "Firenze",
+   "punto_griglia": {
+    "lat": 43.75,
+    "lon": 11.25
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 3.49,
+    "06": 4.65,
+    "12": 9.68,
+    "18": 5.89
+   },
+   "normale": 6.27,
+   "media_giornaliera": 5.93,
+   "anomalia": -0.34,
+   "classe": "nella_norma",
+   "frase": "Il 10 dicembre nell'area di Firenze la temperatura media è stata di 6 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "bari",
+   "nome": "Bari",
+   "punto_griglia": {
+    "lat": 41.0,
+    "lon": 16.75
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 7.49,
+    "06": 7.9,
+    "12": 13.43,
+    "18": 7.39
+   },
+   "normale": 9.91,
+   "media_giornaliera": 9.05,
+   "anomalia": -0.86,
+   "classe": "nella_norma",
+   "frase": "Il 10 dicembre nell'area di Bari la temperatura media è stata di 9 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "catania",
+   "nome": "Catania",
+   "punto_griglia": {
+    "lat": 37.5,
+    "lon": 15.0
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 8.24,
+    "06": 8.4,
+    "12": 16.68,
+    "18": 11.39
+   },
+   "normale": 11.69,
+   "media_giornaliera": 11.18,
+   "anomalia": -0.51,
+   "classe": "nella_norma",
+   "frase": "Il 10 dicembre nell'area di Catania la temperatura media è stata di 11 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "verona",
+   "nome": "Verona",
+   "punto_griglia": {
+    "lat": 45.25,
+    "lon": 11.0
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 3.24,
+    "06": 1.9,
+    "12": 5.43,
+    "18": 3.14
+   },
+   "normale": 5.34,
+   "media_giornaliera": 3.43,
+   "anomalia": -1.91,
+   "classe": "nella_norma",
+   "frase": "Il 10 dicembre nell'area di Verona la temperatura media è stata di 3 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "venezia",
+   "nome": "Venezia",
+   "punto_griglia": {
+    "lat": 45.5,
+    "lon": 12.25
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 1.24,
+    "06": 1.15,
+    "12": 6.68,
+    "18": 4.14
+   },
+   "normale": 7.14,
+   "media_giornaliera": 3.3,
+   "anomalia": -3.84,
+   "classe": "freddo",
+   "frase": "Il 10 dicembre nell'area di Venezia la temperatura media è stata di 3 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+  },
+  {
+   "slug": "padova",
+   "nome": "Padova",
+   "punto_griglia": {
+    "lat": 45.5,
+    "lon": 11.75
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": -1.76,
+    "06": -0.85,
+    "12": 4.68,
+    "18": 2.14
+   },
+   "normale": 4.96,
+   "media_giornaliera": 1.05,
+   "anomalia": -3.91,
+   "classe": "freddo",
+   "frase": "Il 10 dicembre nell'area di Padova la temperatura media è stata di 1 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+  },
+  {
+   "slug": "cagliari",
+   "nome": "Cagliari",
+   "punto_griglia": {
+    "lat": 39.25,
+    "lon": 9.0
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 11.99,
+    "06": 8.9,
+    "12": 15.93,
+    "18": 12.89
+   },
+   "normale": 11.72,
+   "media_giornaliera": 12.43,
+   "anomalia": 0.71,
+   "classe": "nella_norma",
+   "frase": "Il 10 dicembre nell'area di Cagliari la temperatura media è stata di 12 °C, nella norma per questo periodo dell'anno."
+  }
+ ]
+}
