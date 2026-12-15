@@ -1,0 +1,312 @@
+{
+ "giorno": "2026-12-14",
+ "generato_utc": "2026-12-15T07:20:36+00:00",
+ "completo": true,
+ "metodo": "media delle analisi ECMWF (IFS, passo 0) delle ore 00/06/12/18 UTC, confrontata con il normale 1991-2020 da ERA5 calcolato allo stesso modo",
+ "fonte_presente": "ECMWF Open Data, analisi IFS, licenza CC BY 4.0",
+ "fonte_normale": "ERA5, Copernicus Climate Change Service (C3S), licenza CC BY 4.0",
+ "licenza": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+ "attribuzione_obbligatoria": "Dati: ClimaAperto di Emanuel Ciuro (https://emanuelc89.github.io/climaaperto/), elaborazione di analisi ECMWF Open Data e di dati ERA5 Copernicus C3S (CC BY 4.0)",
+ "citta": [
+  {
+   "slug": "roma",
+   "nome": "Roma",
+   "punto_griglia": {
+    "lat": 42.0,
+    "lon": 12.5
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 8.19,
+    "06": 6.51,
+    "12": 12.35,
+    "18": 8.51
+   },
+   "normale": 8.29,
+   "media_giornaliera": 8.89,
+   "anomalia": 0.6,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Roma la temperatura media è stata di 9 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "milano",
+   "nome": "Milano",
+   "punto_griglia": {
+    "lat": 45.25,
+    "lon": 9.25
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 1.19,
+    "06": -0.99,
+    "12": 8.1,
+    "18": 2.51
+   },
+   "normale": 4.37,
+   "media_giornaliera": 2.7,
+   "anomalia": -1.67,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Milano la temperatura media è stata di 3 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "napoli",
+   "nome": "Napoli",
+   "punto_griglia": {
+    "lat": 41.0,
+    "lon": 14.5
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 7.44,
+    "06": 8.01,
+    "12": 10.85,
+    "18": 8.01
+   },
+   "normale": 8.35,
+   "media_giornaliera": 8.58,
+   "anomalia": 0.23,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Napoli la temperatura media è stata di 9 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "torino",
+   "nome": "Torino",
+   "punto_griglia": {
+    "lat": 45.0,
+    "lon": 7.75
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 0.69,
+    "06": 1.51,
+    "12": 9.1,
+    "18": 3.01
+   },
+   "normale": 3.47,
+   "media_giornaliera": 3.58,
+   "anomalia": 0.11,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Torino la temperatura media è stata di 4 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "bologna",
+   "nome": "Bologna",
+   "punto_griglia": {
+    "lat": 44.5,
+    "lon": 11.5
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 2.19,
+    "06": 1.01,
+    "12": 7.35,
+    "18": 3.01
+   },
+   "normale": 5.27,
+   "media_giornaliera": 3.39,
+   "anomalia": -1.88,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Bologna la temperatura media è stata di 3 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "firenze",
+   "nome": "Firenze",
+   "punto_griglia": {
+    "lat": 43.75,
+    "lon": 11.25
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 2.69,
+    "06": -0.49,
+    "12": 10.35,
+    "18": 5.51
+   },
+   "normale": 5.85,
+   "media_giornaliera": 4.51,
+   "anomalia": -1.34,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Firenze la temperatura media è stata di 5 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "bari",
+   "nome": "Bari",
+   "punto_griglia": {
+    "lat": 41.0,
+    "lon": 16.75
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 6.44,
+    "06": 7.51,
+    "12": 12.6,
+    "18": 8.01
+   },
+   "normale": 9.55,
+   "media_giornaliera": 8.64,
+   "anomalia": -0.91,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Bari la temperatura media è stata di 9 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "catania",
+   "nome": "Catania",
+   "punto_griglia": {
+    "lat": 37.5,
+    "lon": 15.0
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 7.44,
+    "06": 8.26,
+    "12": 17.1,
+    "18": 10.76
+   },
+   "normale": 11.32,
+   "media_giornaliera": 10.89,
+   "anomalia": -0.43,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Catania la temperatura media è stata di 11 °C, nella norma per questo periodo dell'anno."
+  },
+  {
+   "slug": "verona",
+   "nome": "Verona",
+   "punto_griglia": {
+    "lat": 45.25,
+    "lon": 11.0
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": -0.56,
+    "06": -1.24,
+    "12": 6.35,
+    "18": 1.51
+   },
+   "normale": 4.84,
+   "media_giornaliera": 1.51,
+   "anomalia": -3.33,
+   "classe": "freddo",
+   "frase": "Il 14 dicembre nell'area di Verona la temperatura media è stata di 2 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+  },
+  {
+   "slug": "venezia",
+   "nome": "Venezia",
+   "punto_griglia": {
+    "lat": 45.5,
+    "lon": 12.25
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 1.69,
+    "06": -2.24,
+    "12": 7.6,
+    "18": 3.26
+   },
+   "normale": 6.68,
+   "media_giornaliera": 2.58,
+   "anomalia": -4.1,
+   "classe": "freddo",
+   "frase": "Il 14 dicembre nell'area di Venezia la temperatura media è stata di 3 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+  },
+  {
+   "slug": "padova",
+   "nome": "Padova",
+   "punto_griglia": {
+    "lat": 45.5,
+    "lon": 11.75
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": -0.31,
+    "06": -2.24,
+    "12": 6.6,
+    "18": 1.26
+   },
+   "normale": 4.46,
+   "media_giornaliera": 1.33,
+   "anomalia": -3.13,
+   "classe": "freddo",
+   "frase": "Il 14 dicembre nell'area di Padova la temperatura media è stata di 1 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+  },
+  {
+   "slug": "cagliari",
+   "nome": "Cagliari",
+   "punto_griglia": {
+    "lat": 39.25,
+    "lon": 9.0
+   },
+   "orari_disponibili": [
+    0,
+    6,
+    12,
+    18
+   ],
+   "valori_orari": {
+    "00": 12.94,
+    "06": 13.26,
+    "12": 16.35,
+    "18": 12.51
+   },
+   "normale": 11.37,
+   "media_giornaliera": 13.76,
+   "anomalia": 2.39,
+   "classe": "caldo",
+   "frase": "Il 14 dicembre nell'area di Cagliari la temperatura media è stata di 14 °C, circa 2 gradi sopra il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più caldi di questo periodo negli ultimi 30 anni."
+  }
+ ]
+}

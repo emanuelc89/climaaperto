@@ -1,6 +1,6 @@
 {
- "giorno": "2026-12-13",
- "generato_utc": "2026-12-14T13:20:35+00:00",
+ "giorno": "2026-12-14",
+ "generato_utc": "2026-12-15T07:20:36+00:00",
  "completo": true,
  "metodo": "media delle analisi ECMWF (IFS, passo 0) delle ore 00/06/12/18 UTC, confrontata con il normale 1991-2020 da ERA5 calcolato allo stesso modo",
  "fonte_presente": "ECMWF Open Data, analisi IFS, licenza CC BY 4.0",
@@ -22,16 +22,16 @@
     18
    ],
    "valori_orari": {
-    "00": 2.01,
-    "06": -0.1,
-    "12": 11.78,
-    "18": 9.54
+    "00": 8.19,
+    "06": 6.51,
+    "12": 12.35,
+    "18": 8.51
    },
-   "normale": 8.4,
-   "media_giornaliera": 5.81,
-   "anomalia": -2.59,
-   "classe": "freddo",
-   "frase": "Il 13 dicembre nell'area di Roma la temperatura media è stata di 6 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "normale": 8.29,
+   "media_giornaliera": 8.89,
+   "anomalia": 0.6,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Roma la temperatura media è stata di 9 °C, nella norma per questo periodo dell'anno."
   },
   {
    "slug": "milano",
@@ -47,16 +47,16 @@
     18
    ],
    "valori_orari": {
-    "00": -1.74,
-    "06": -2.6,
-    "12": 6.78,
-    "18": 1.79
+    "00": 1.19,
+    "06": -0.99,
+    "12": 8.1,
+    "18": 2.51
    },
-   "normale": 4.49,
-   "media_giornaliera": 1.06,
-   "anomalia": -3.43,
-   "classe": "freddo",
-   "frase": "Il 13 dicembre nell'area di Milano la temperatura media è stata di 1 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "normale": 4.37,
+   "media_giornaliera": 2.7,
+   "anomalia": -1.67,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Milano la temperatura media è stata di 3 °C, nella norma per questo periodo dell'anno."
   },
   {
    "slug": "napoli",
@@ -72,16 +72,16 @@
     18
    ],
    "valori_orari": {
-    "00": 3.76,
-    "06": 1.4,
-    "12": 10.53,
-    "18": 7.54
+    "00": 7.44,
+    "06": 8.01,
+    "12": 10.85,
+    "18": 8.01
    },
-   "normale": 8.46,
-   "media_giornaliera": 5.81,
-   "anomalia": -2.65,
-   "classe": "freddo",
-   "frase": "Il 13 dicembre nell'area di Napoli la temperatura media è stata di 6 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "normale": 8.35,
+   "media_giornaliera": 8.58,
+   "anomalia": 0.23,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Napoli la temperatura media è stata di 9 °C, nella norma per questo periodo dell'anno."
   },
   {
    "slug": "torino",
@@ -97,16 +97,16 @@
     18
    ],
    "valori_orari": {
-    "00": 0.51,
-    "06": -1.1,
-    "12": 7.03,
-    "18": 1.79
+    "00": 0.69,
+    "06": 1.51,
+    "12": 9.1,
+    "18": 3.01
    },
-   "normale": 3.59,
-   "media_giornaliera": 2.06,
-   "anomalia": -1.53,
+   "normale": 3.47,
+   "media_giornaliera": 3.58,
+   "anomalia": 0.11,
    "classe": "nella_norma",
-   "frase": "Il 13 dicembre nell'area di Torino la temperatura media è stata di 2 °C, nella norma per questo periodo dell'anno."
+   "frase": "Il 14 dicembre nell'area di Torino la temperatura media è stata di 4 °C, nella norma per questo periodo dell'anno."
   },
   {
    "slug": "bologna",
@@ -122,16 +122,16 @@
     18
    ],
    "valori_orari": {
-    "00": 0.01,
-    "06": -0.1,
-    "12": 7.03,
-    "18": 3.04
+    "00": 2.19,
+    "06": 1.01,
+    "12": 7.35,
+    "18": 3.01
    },
-   "normale": 5.4,
-   "media_giornaliera": 2.49,
-   "anomalia": -2.91,
-   "classe": "freddo",
-   "frase": "Il 13 dicembre nell'area di Bologna la temperatura media è stata di 2 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "normale": 5.27,
+   "media_giornaliera": 3.39,
+   "anomalia": -1.88,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Bologna la temperatura media è stata di 3 °C, nella norma per questo periodo dell'anno."
   },
   {
    "slug": "firenze",
@@ -147,16 +147,16 @@
     18
    ],
    "valori_orari": {
-    "00": 0.76,
-    "06": -1.1,
-    "12": 7.28,
-    "18": 5.29
+    "00": 2.69,
+    "06": -0.49,
+    "12": 10.35,
+    "18": 5.51
    },
-   "normale": 5.96,
-   "media_giornaliera": 3.06,
-   "anomalia": -2.9,
-   "classe": "freddo",
-   "frase": "Il 13 dicembre nell'area di Firenze la temperatura media è stata di 3 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "normale": 5.85,
+   "media_giornaliera": 4.51,
+   "anomalia": -1.34,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Firenze la temperatura media è stata di 5 °C, nella norma per questo periodo dell'anno."
   },
   {
    "slug": "bari",
@@ -172,16 +172,16 @@
     18
    ],
    "valori_orari": {
-    "00": 4.26,
-    "06": 3.15,
-    "12": 11.28,
-    "18": 6.29
+    "00": 6.44,
+    "06": 7.51,
+    "12": 12.6,
+    "18": 8.01
    },
-   "normale": 9.65,
-   "media_giornaliera": 6.24,
-   "anomalia": -3.41,
-   "classe": "freddo",
-   "frase": "Il 13 dicembre nell'area di Bari la temperatura media è stata di 6 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "normale": 9.55,
+   "media_giornaliera": 8.64,
+   "anomalia": -0.91,
+   "classe": "nella_norma",
+   "frase": "Il 14 dicembre nell'area di Bari la temperatura media è stata di 9 °C, nella norma per questo periodo dell'anno."
   },
   {
    "slug": "catania",
@@ -197,16 +197,16 @@
     18
    ],
    "valori_orari": {
-    "00": 9.01,
-    "06": 6.9,
-    "12": 14.53,
-    "18": 10.54
+    "00": 7.44,
+    "06": 8.26,
+    "12": 17.1,
+    "18": 10.76
    },
-   "normale": 11.42,
-   "media_giornaliera": 10.24,
-   "anomalia": -1.18,
+   "normale": 11.32,
+   "media_giornaliera": 10.89,
+   "anomalia": -0.43,
    "classe": "nella_norma",
-   "frase": "Il 13 dicembre nell'area di Catania la temperatura media è stata di 10 °C, nella norma per questo periodo dell'anno."
+   "frase": "Il 14 dicembre nell'area di Catania la temperatura media è stata di 11 °C, nella norma per questo periodo dell'anno."
   },
   {
    "slug": "verona",
@@ -222,16 +222,16 @@
     18
    ],
    "valori_orari": {
-    "00": -0.49,
-    "06": -2.35,
-    "12": 5.78,
-    "18": 0.79
+    "00": -0.56,
+    "06": -1.24,
+    "12": 6.35,
+    "18": 1.51
    },
-   "normale": 4.97,
-   "media_giornaliera": 0.93,
-   "anomalia": -4.04,
+   "normale": 4.84,
+   "media_giornaliera": 1.51,
+   "anomalia": -3.33,
    "classe": "freddo",
-   "frase": "Il 13 dicembre nell'area di Verona la temperatura media è stata di 1 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "frase": "Il 14 dicembre nell'area di Verona la temperatura media è stata di 2 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
   },
   {
    "slug": "venezia",
@@ -247,16 +247,16 @@
     18
    ],
    "valori_orari": {
-    "00": -0.24,
-    "06": -0.6,
-    "12": 6.28,
-    "18": 2.54
+    "00": 1.69,
+    "06": -2.24,
+    "12": 7.6,
+    "18": 3.26
    },
-   "normale": 6.8,
-   "media_giornaliera": 1.99,
-   "anomalia": -4.81,
-   "classe": "molto_freddo",
-   "frase": "Il 13 dicembre nell'area di Venezia la temperatura media è stata di 2 °C, circa 5 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
+   "normale": 6.68,
+   "media_giornaliera": 2.58,
+   "anomalia": -4.1,
+   "classe": "freddo",
+   "frase": "Il 14 dicembre nell'area di Venezia la temperatura media è stata di 3 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 5% dei giorni più freddi di questo periodo negli ultimi 30 anni."
   },
   {
    "slug": "padova",
@@ -272,16 +272,16 @@
     18
    ],
    "valori_orari": {
-    "00": -1.49,
-    "06": -1.85,
-    "12": 6.03,
-    "18": 1.04
+    "00": -0.31,
+    "06": -2.24,
+    "12": 6.6,
+    "18": 1.26
    },
-   "normale": 4.59,
-   "media_giornaliera": 0.93,
-   "anomalia": -3.66,
+   "normale": 4.46,
+   "media_giornaliera": 1.33,
+   "anomalia": -3.13,
    "classe": "freddo",
-   "frase": "Il 13 dicembre nell'area di Padova la temperatura media è stata di 1 °C, circa 4 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
+   "frase": "Il 14 dicembre nell'area di Padova la temperatura media è stata di 1 °C, circa 3 gradi sotto il normale per questo periodo dell'anno (riferimento 1991-2020)."
   },
   {
    "slug": "cagliari",
@@ -297,16 +297,16 @@
     18
    ],
    "valori_orari": {
-    "00": 9.26,
-    "06": 8.4,
-    "12": 15.03,
-    "18": 12.29
+    "00": 12.94,
+    "06": 13.26,
+    "12": 16.35,
+    "18": 12.51
    },
-   "normale": 11.47,
-   "media_giornaliera": 11.24,
-   "anomalia": -0.23,
-   "classe": "nella_norma",
-   "frase": "Il 13 dicembre nell'area di Cagliari la temperatura media è stata di 11 °C, nella norma per questo periodo dell'anno."
+   "normale": 11.37,
+   "media_giornaliera": 13.76,
+   "anomalia": 2.39,
+   "classe": "caldo",
+   "frase": "Il 14 dicembre nell'area di Cagliari la temperatura media è stata di 14 °C, circa 2 gradi sopra il normale per questo periodo dell'anno (riferimento 1991-2020). È tra il 10% dei giorni più caldi di questo periodo negli ultimi 30 anni."
   }
  ]
 }
